@@ -1,4 +1,4 @@
-# AI Defence Lab — Adversarial Red/Blue Team for Payment Fraud
+# GenAI-Powered Adversarial Defense for Payment Fraud
 
 Built for the Mastercard Innovation Challenge @ GFF 2026 ("AI Defence Lab for
 Payment Security"). A hybrid ML + multi-agent GenAI system that simulates
