@@ -1,0 +1,8002 @@
+[
+  {
+    "case": {
+      "amount": 255.05,
+      "hour_of_day": 12,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2718.03,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1817.79,
+      "hour_of_day": 15,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 498.77,
+      "hour_of_day": 13,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2248.9,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2587.1,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1389.49,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 378.7,
+      "hour_of_day": 4,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 224.16,
+      "hour_of_day": 1,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2457.73,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 4
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2039.09,
+      "hour_of_day": 14,
+      "merchant_category": "Telecommunications",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 35.52,
+      "hour_of_day": 22,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 106.97,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 71.13,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 141.8,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 8.91,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 396.42,
+      "hour_of_day": 22,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 133.26,
+      "hour_of_day": 10,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 705.58,
+      "hour_of_day": 14,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 483.56,
+      "hour_of_day": 10,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 404.97,
+      "hour_of_day": 18,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 383.27,
+      "hour_of_day": 9,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2793.53,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 188.92,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2300.29,
+      "hour_of_day": 12,
+      "merchant_category": "Telecommunications",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 263.15,
+      "hour_of_day": 14,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 305.98,
+      "hour_of_day": 5,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 146.66,
+      "hour_of_day": 10,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 275.38,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 455.53,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1849.4,
+      "hour_of_day": 0,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 569.19,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 252.83,
+      "hour_of_day": 18,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 257.53,
+      "hour_of_day": 8,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 278.17,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 46.28,
+      "hour_of_day": 17,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 9
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 212.56,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 341.9,
+      "hour_of_day": 20,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 525.71,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1309.15,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 470.05,
+      "hour_of_day": 13,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 274.85,
+      "hour_of_day": 20,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2786.47,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 383.54,
+      "hour_of_day": 21,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 284.25,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 145.5,
+      "hour_of_day": 5,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 469.13,
+      "hour_of_day": 17,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 161.06,
+      "hour_of_day": 4,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 357.86,
+      "hour_of_day": 0,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 92.64,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 84.79,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1428.92,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2225.21,
+      "hour_of_day": 3,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 364.06,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 569.32,
+      "hour_of_day": 9,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 468.47,
+      "hour_of_day": 11,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 390.13,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 230.21,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 434.98,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 392.13,
+      "hour_of_day": 22,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 479.93,
+      "hour_of_day": 6,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 242.75,
+      "hour_of_day": 13,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 104.0,
+      "hour_of_day": 6,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 265.8,
+      "hour_of_day": 0,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 314.45,
+      "hour_of_day": 1,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 576.55,
+      "hour_of_day": 17,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 119.69,
+      "hour_of_day": 13,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 326.5,
+      "hour_of_day": 19,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 583.17,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 441.53,
+      "hour_of_day": 18,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 593.03,
+      "hour_of_day": 11,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 83.73,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 28.08,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 27.06,
+      "hour_of_day": 18,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 321.55,
+      "hour_of_day": 18,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 67.21,
+      "hour_of_day": 18,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 201.76,
+      "hour_of_day": 21,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 121.68,
+      "hour_of_day": 20,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 364.55,
+      "hour_of_day": 19,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 271.02,
+      "hour_of_day": 7,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1403.77,
+      "hour_of_day": 12,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 61.8,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 44.04,
+      "hour_of_day": 18,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 322.42,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 38.72,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 236.16,
+      "hour_of_day": 20,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 239.36,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2885.09,
+      "hour_of_day": 1,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 508.55,
+      "hour_of_day": 6,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 429.6,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 227.1,
+      "hour_of_day": 20,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 250.49,
+      "hour_of_day": 4,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 502.43,
+      "hour_of_day": 21,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 335.79,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 466.69,
+      "hour_of_day": 22,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 834.55,
+      "hour_of_day": 21,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 432.12,
+      "hour_of_day": 10,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 448.18,
+      "hour_of_day": 18,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 438.89,
+      "hour_of_day": 3,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 463.37,
+      "hour_of_day": 22,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 167.25,
+      "hour_of_day": 6,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 445.44,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 105.48,
+      "hour_of_day": 19,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1437.87,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1234.66,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2186.05,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 287.15,
+      "hour_of_day": 2,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 492.33,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 328.94,
+      "hour_of_day": 5,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 332.46,
+      "hour_of_day": 20,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 324.44,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 526.32,
+      "hour_of_day": 19,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 239.37,
+      "hour_of_day": 15,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 202.19,
+      "hour_of_day": 19,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 476.78,
+      "hour_of_day": 9,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 774.85,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 174.88,
+      "hour_of_day": 2,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 418.02,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1839.46,
+      "hour_of_day": 0,
+      "merchant_category": "Telecommunications",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 273.23,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 348.41,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 342.69,
+      "hour_of_day": 16,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 72.01,
+      "hour_of_day": 19,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1246.1,
+      "hour_of_day": 22,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 196.9,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 430.76,
+      "hour_of_day": 20,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 194.93,
+      "hour_of_day": 8,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 240.47,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 563.76,
+      "hour_of_day": 15,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 449.19,
+      "hour_of_day": 6,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 261.22,
+      "hour_of_day": 17,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 312.85,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 9
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2068.81,
+      "hour_of_day": 15,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 268.81,
+      "hour_of_day": 1,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 593.62,
+      "hour_of_day": 5,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1584.68,
+      "hour_of_day": 12,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 547.31,
+      "hour_of_day": 12,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2732.97,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 249.59,
+      "hour_of_day": 5,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 62.29,
+      "hour_of_day": 19,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 660.93,
+      "hour_of_day": 15,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 408.29,
+      "hour_of_day": 19,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 211.27,
+      "hour_of_day": 10,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1756.43,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 13
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 296.96,
+      "hour_of_day": 9,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 58.07,
+      "hour_of_day": 13,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 423.58,
+      "hour_of_day": 4,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 500.21,
+      "hour_of_day": 21,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 376.26,
+      "hour_of_day": 15,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2146.68,
+      "hour_of_day": 0,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 200.07,
+      "hour_of_day": 13,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 177.18,
+      "hour_of_day": 21,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2040.5,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 335.57,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 376.11,
+      "hour_of_day": 1,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1731.77,
+      "hour_of_day": 15,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 579.6,
+      "hour_of_day": 19,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1994.96,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 451.32,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 720.15,
+      "hour_of_day": 4,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 564.2,
+      "hour_of_day": 15,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 540.46,
+      "hour_of_day": 19,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1133.28,
+      "hour_of_day": 0,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 257.47,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 981.91,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 225.47,
+      "hour_of_day": 0,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 513.89,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2203.53,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1840.13,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 410.35,
+      "hour_of_day": 14,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 257.29,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 257.87,
+      "hour_of_day": 9,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 274.11,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 358.38,
+      "hour_of_day": 10,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 206.46,
+      "hour_of_day": 7,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2119.92,
+      "hour_of_day": 10,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 91.81,
+      "hour_of_day": 9,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 292.41,
+      "hour_of_day": 13,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 147.67,
+      "hour_of_day": 10,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1858.82,
+      "hour_of_day": 3,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 577.0,
+      "hour_of_day": 14,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 428.65,
+      "hour_of_day": 7,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 131.84,
+      "hour_of_day": 16,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 125.59,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 298.93,
+      "hour_of_day": 12,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 541.26,
+      "hour_of_day": 10,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 159.12,
+      "hour_of_day": 5,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 414.76,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 169.3,
+      "hour_of_day": 9,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 292.19,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 497.07,
+      "hour_of_day": 16,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 96.58,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 423.18,
+      "hour_of_day": 15,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 409.24,
+      "hour_of_day": 9,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 267.38,
+      "hour_of_day": 15,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 104.23,
+      "hour_of_day": 13,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 446.16,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 584.82,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 221.88,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 60.31,
+      "hour_of_day": 14,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 140.05,
+      "hour_of_day": 16,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 210.18,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 229.62,
+      "hour_of_day": 22,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1443.21,
+      "hour_of_day": 11,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2513.69,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2645.2,
+      "hour_of_day": 9,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 227.53,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 496.19,
+      "hour_of_day": 15,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 444.41,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 77.58,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 401.8,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 332.98,
+      "hour_of_day": 19,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 307.67,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 87.33,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 562.09,
+      "hour_of_day": 15,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 535.52,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 586.51,
+      "hour_of_day": 0,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 249.57,
+      "hour_of_day": 4,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 448.29,
+      "hour_of_day": 10,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 567.41,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 70.99,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2272.96,
+      "hour_of_day": 3,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 196.65,
+      "hour_of_day": 1,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1004.98,
+      "hour_of_day": 21,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 118.65,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 199.54,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 504.4,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 386.74,
+      "hour_of_day": 16,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 438.27,
+      "hour_of_day": 8,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 300.46,
+      "hour_of_day": 13,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 76.57,
+      "hour_of_day": 13,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 589.61,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 407.0,
+      "hour_of_day": 21,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 468.13,
+      "hour_of_day": 15,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 373.71,
+      "hour_of_day": 20,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 212.69,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2993.16,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1423.59,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 602.81,
+      "hour_of_day": 11,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 258.56,
+      "hour_of_day": 11,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 351.82,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2125.36,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 523.08,
+      "hour_of_day": 16,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 56.95,
+      "hour_of_day": 9,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2573.97,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2336.59,
+      "hour_of_day": 17,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2861.85,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 4
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 432.64,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 407.59,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 284.57,
+      "hour_of_day": 21,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 156.56,
+      "hour_of_day": 15,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 245.03,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 311.36,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 469.06,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 672.11,
+      "hour_of_day": 18,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1715.57,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 679.21,
+      "hour_of_day": 22,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2639.21,
+      "hour_of_day": 11,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 358.82,
+      "hour_of_day": 21,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 444.86,
+      "hour_of_day": 12,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 354.27,
+      "hour_of_day": 19,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1867.84,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 348.96,
+      "hour_of_day": 9,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 283.5,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 309.57,
+      "hour_of_day": 0,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 240.62,
+      "hour_of_day": 12,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1779.98,
+      "hour_of_day": 4,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 170.73,
+      "hour_of_day": 7,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 106.22,
+      "hour_of_day": 11,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 537.63,
+      "hour_of_day": 19,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2060.17,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 226.3,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 82.99,
+      "hour_of_day": 11,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 171.84,
+      "hour_of_day": 10,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 329.95,
+      "hour_of_day": 4,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 9
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 28.54,
+      "hour_of_day": 17,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1366.06,
+      "hour_of_day": 12,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 581.59,
+      "hour_of_day": 19,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 411.92,
+      "hour_of_day": 16,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 129.15,
+      "hour_of_day": 22,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 479.16,
+      "hour_of_day": 17,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 131.94,
+      "hour_of_day": 13,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 104.0,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 278.86,
+      "hour_of_day": 16,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 518.65,
+      "hour_of_day": 5,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2522.41,
+      "hour_of_day": 0,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 210.37,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 696.12,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1015.19,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 515.93,
+      "hour_of_day": 9,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 357.4,
+      "hour_of_day": 17,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 215.25,
+      "hour_of_day": 12,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 113.52,
+      "hour_of_day": 9,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 155.46,
+      "hour_of_day": 20,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 243.14,
+      "hour_of_day": 17,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 241.5,
+      "hour_of_day": 14,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 204.13,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 6
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 358.03,
+      "hour_of_day": 12,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 568.54,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 395.98,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2927.53,
+      "hour_of_day": 10,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 148.5,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 51.05,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 240.49,
+      "hour_of_day": 17,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 471.72,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 229.69,
+      "hour_of_day": 3,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 59.38,
+      "hour_of_day": 14,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 473.73,
+      "hour_of_day": 13,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 106.57,
+      "hour_of_day": 11,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1687.98,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 6
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 328.76,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 15
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 195.09,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1386.53,
+      "hour_of_day": 0,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 206.41,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 576.9,
+      "hour_of_day": 8,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2122.41,
+      "hour_of_day": 18,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 293.84,
+      "hour_of_day": 6,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 572.37,
+      "hour_of_day": 8,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 155.5,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 810.81,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 541.48,
+      "hour_of_day": 6,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 249.87,
+      "hour_of_day": 4,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2622.01,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 107.55,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 344.71,
+      "hour_of_day": 11,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 187.41,
+      "hour_of_day": 10,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 228.02,
+      "hour_of_day": 21,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 263.91,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 570.58,
+      "hour_of_day": 10,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 106.26,
+      "hour_of_day": 12,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 222.9,
+      "hour_of_day": 17,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 481.06,
+      "hour_of_day": 3,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 250.8,
+      "hour_of_day": 20,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 160.64,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 96.66,
+      "hour_of_day": 20,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 223.4,
+      "hour_of_day": 12,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 335.23,
+      "hour_of_day": 15,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 502.78,
+      "hour_of_day": 21,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 381.63,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 7
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 233.09,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 25.77,
+      "hour_of_day": 3,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 6
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 61.87,
+      "hour_of_day": 3,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 455.11,
+      "hour_of_day": 7,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 541.14,
+      "hour_of_day": 5,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 434.26,
+      "hour_of_day": 19,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 926.42,
+      "hour_of_day": 3,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 12
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 147.62,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2853.6,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 500.78,
+      "hour_of_day": 15,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 392.99,
+      "hour_of_day": 10,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 217.7,
+      "hour_of_day": 17,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 423.74,
+      "hour_of_day": 5,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 441.61,
+      "hour_of_day": 21,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1043.31,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1502.12,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 167.93,
+      "hour_of_day": 10,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 76.92,
+      "hour_of_day": 5,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1355.92,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 7
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 480.63,
+      "hour_of_day": 11,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 569.24,
+      "hour_of_day": 21,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1566.17,
+      "hour_of_day": 4,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 66.4,
+      "hour_of_day": 20,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 340.77,
+      "hour_of_day": 14,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2342.15,
+      "hour_of_day": 13,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 323.74,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 72.56,
+      "hour_of_day": 8,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 400.79,
+      "hour_of_day": 1,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 236.37,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1805.39,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 214.25,
+      "hour_of_day": 18,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 531.58,
+      "hour_of_day": 7,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 470.02,
+      "hour_of_day": 20,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 395.7,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 364.0,
+      "hour_of_day": 21,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 595.41,
+      "hour_of_day": 4,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 325.93,
+      "hour_of_day": 13,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 186.98,
+      "hour_of_day": 5,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 366.06,
+      "hour_of_day": 14,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 519.18,
+      "hour_of_day": 12,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 211.09,
+      "hour_of_day": 17,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 359.83,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 15
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 519.87,
+      "hour_of_day": 11,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2117.54,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 177.73,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 416.18,
+      "hour_of_day": 22,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 320.12,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 596.93,
+      "hour_of_day": 6,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 579.17,
+      "hour_of_day": 15,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 388.89,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 202.89,
+      "hour_of_day": 12,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 102.55,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 12.03,
+      "hour_of_day": 21,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 397.66,
+      "hour_of_day": 14,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 126.61,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 314.21,
+      "hour_of_day": 17,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 789.94,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 110.94,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 287.65,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 237.41,
+      "hour_of_day": 11,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 487.49,
+      "hour_of_day": 18,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 66.31,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 174.45,
+      "hour_of_day": 17,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 329.44,
+      "hour_of_day": 18,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 583.62,
+      "hour_of_day": 7,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1101.67,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 12
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 437.09,
+      "hour_of_day": 7,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 473.15,
+      "hour_of_day": 17,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 276.74,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 298.05,
+      "hour_of_day": 10,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 145.6,
+      "hour_of_day": 17,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 15
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 261.41,
+      "hour_of_day": 6,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 275.34,
+      "hour_of_day": 4,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 161.4,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2361.47,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 12
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 313.54,
+      "hour_of_day": 5,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 248.06,
+      "hour_of_day": 17,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 17.41,
+      "hour_of_day": 16,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 294.9,
+      "hour_of_day": 18,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 254.12,
+      "hour_of_day": 17,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1925.33,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 556.53,
+      "hour_of_day": 8,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2437.54,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 186.74,
+      "hour_of_day": 0,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1607.83,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 13
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 245.57,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 398.67,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 81.69,
+      "hour_of_day": 8,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 300.84,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 154.04,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 337.98,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 186.1,
+      "hour_of_day": 10,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 451.28,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2343.75,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 170.83,
+      "hour_of_day": 0,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 521.7,
+      "hour_of_day": 20,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 340.56,
+      "hour_of_day": 19,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 356.09,
+      "hour_of_day": 19,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 80.59,
+      "hour_of_day": 12,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 449.7,
+      "hour_of_day": 19,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 254.84,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 372.11,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 302.38,
+      "hour_of_day": 11,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 92.8,
+      "hour_of_day": 19,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1562.72,
+      "hour_of_day": 10,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 210.11,
+      "hour_of_day": 19,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 267.78,
+      "hour_of_day": 17,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 570.69,
+      "hour_of_day": 17,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1411.7,
+      "hour_of_day": 21,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 232.66,
+      "hour_of_day": 12,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 24.65,
+      "hour_of_day": 8,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 469.24,
+      "hour_of_day": 22,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 54.27,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 14
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 587.92,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 132.2,
+      "hour_of_day": 18,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 249.41,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 393.09,
+      "hour_of_day": 13,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1166.55,
+      "hour_of_day": 4,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 9
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 822.5,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 5.93,
+      "hour_of_day": 11,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 553.9,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 143.43,
+      "hour_of_day": 8,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 120.52,
+      "hour_of_day": 16,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 900.04,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1280.55,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 84.78,
+      "hour_of_day": 9,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 312.22,
+      "hour_of_day": 7,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 248.43,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 385.25,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 46.64,
+      "hour_of_day": 9,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 353.8,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 836.81,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 503.1,
+      "hour_of_day": 10,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 458.51,
+      "hour_of_day": 6,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 92.3,
+      "hour_of_day": 5,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 391.43,
+      "hour_of_day": 0,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 423.54,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 102.15,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 609.52,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 7
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 97.14,
+      "hour_of_day": 9,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 269.85,
+      "hour_of_day": 5,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 619.79,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 161.86,
+      "hour_of_day": 16,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 4
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 553.7,
+      "hour_of_day": 4,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 199.29,
+      "hour_of_day": 5,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 104.3,
+      "hour_of_day": 15,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 261.9,
+      "hour_of_day": 6,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 270.31,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2024.27,
+      "hour_of_day": 0,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 100.94,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1876.24,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 107.87,
+      "hour_of_day": 22,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 306.83,
+      "hour_of_day": 16,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 99.64,
+      "hour_of_day": 6,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 557.57,
+      "hour_of_day": 4,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 9
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 94.07,
+      "hour_of_day": 16,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 363.89,
+      "hour_of_day": 13,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 38.74,
+      "hour_of_day": 17,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 403.12,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 30.51,
+      "hour_of_day": 0,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 205.3,
+      "hour_of_day": 11,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 581.99,
+      "hour_of_day": 17,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 93.05,
+      "hour_of_day": 0,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2511.51,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1789.41,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1025.62,
+      "hour_of_day": 19,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 272.32,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 562.47,
+      "hour_of_day": 10,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 364.06,
+      "hour_of_day": 10,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 298.36,
+      "hour_of_day": 7,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 69.01,
+      "hour_of_day": 15,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1973.33,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 241.87,
+      "hour_of_day": 8,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 20.28,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 50.44,
+      "hour_of_day": 17,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 451.84,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1312.24,
+      "hour_of_day": 16,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 81.69,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 54.02,
+      "hour_of_day": 19,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 175.68,
+      "hour_of_day": 17,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 336.84,
+      "hour_of_day": 16,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 237.6,
+      "hour_of_day": 8,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 146.09,
+      "hour_of_day": 6,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 156.66,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 259.89,
+      "hour_of_day": 10,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1328.32,
+      "hour_of_day": 18,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 197.64,
+      "hour_of_day": 11,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 5
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 428.53,
+      "hour_of_day": 21,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 297.79,
+      "hour_of_day": 11,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 355.37,
+      "hour_of_day": 14,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 17.97,
+      "hour_of_day": 9,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 47.73,
+      "hour_of_day": 0,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 15
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 567.68,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 183.7,
+      "hour_of_day": 7,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 405.59,
+      "hour_of_day": 5,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 382.82,
+      "hour_of_day": 9,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 492.66,
+      "hour_of_day": 20,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 396.27,
+      "hour_of_day": 18,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2572.03,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 463.21,
+      "hour_of_day": 17,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 966.22,
+      "hour_of_day": 21,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 445.0,
+      "hour_of_day": 4,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 79.65,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 455.95,
+      "hour_of_day": 19,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 282.16,
+      "hour_of_day": 22,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 214.11,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 251.96,
+      "hour_of_day": 16,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 451.89,
+      "hour_of_day": 16,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 60.45,
+      "hour_of_day": 15,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 543.54,
+      "hour_of_day": 10,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 111.59,
+      "hour_of_day": 6,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 549.21,
+      "hour_of_day": 8,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 269.97,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1648.4,
+      "hour_of_day": 2,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 106.58,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 179.48,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2646.02,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 34.07,
+      "hour_of_day": 0,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 236.29,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 185.61,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 181.59,
+      "hour_of_day": 21,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 746.52,
+      "hour_of_day": 22,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 39.8,
+      "hour_of_day": 16,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 328.26,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2407.42,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 43.69,
+      "hour_of_day": 6,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 317.01,
+      "hour_of_day": 19,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1015.64,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 7
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 84.78,
+      "hour_of_day": 22,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 329.42,
+      "hour_of_day": 13,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 462.17,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 347.4,
+      "hour_of_day": 10,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 374.17,
+      "hour_of_day": 12,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 104.37,
+      "hour_of_day": 7,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 219.31,
+      "hour_of_day": 7,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 309.18,
+      "hour_of_day": 22,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 4
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 549.07,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 7
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 73.22,
+      "hour_of_day": 16,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 825.33,
+      "hour_of_day": 22,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 54.56,
+      "hour_of_day": 5,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 251.2,
+      "hour_of_day": 6,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2813.59,
+      "hour_of_day": 0,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 131.32,
+      "hour_of_day": 1,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 451.53,
+      "hour_of_day": 12,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 120.02,
+      "hour_of_day": 20,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2201.7,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 13
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2841.98,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 532.02,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 468.31,
+      "hour_of_day": 20,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 877.08,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1537.27,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 495.09,
+      "hour_of_day": 7,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 62.52,
+      "hour_of_day": 16,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 255.15,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 61.2,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 12
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 503.04,
+      "hour_of_day": 20,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 231.79,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 67.99,
+      "hour_of_day": 10,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 371.7,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 101.16,
+      "hour_of_day": 6,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 415.69,
+      "hour_of_day": 16,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 347.31,
+      "hour_of_day": 9,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 561.5,
+      "hour_of_day": 21,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 243.03,
+      "hour_of_day": 21,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 85.39,
+      "hour_of_day": 19,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 457.0,
+      "hour_of_day": 13,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 120.63,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 545.72,
+      "hour_of_day": 10,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 513.7,
+      "hour_of_day": 12,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 594.92,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1573.85,
+      "hour_of_day": 14,
+      "merchant_category": "Telecommunications",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 420.65,
+      "hour_of_day": 5,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 476.87,
+      "hour_of_day": 8,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 467.57,
+      "hour_of_day": 9,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 575.05,
+      "hour_of_day": 20,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 177.34,
+      "hour_of_day": 0,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 405.22,
+      "hour_of_day": 14,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 108.14,
+      "hour_of_day": 0,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 73.3,
+      "hour_of_day": 13,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 408.56,
+      "hour_of_day": 13,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 41.12,
+      "hour_of_day": 7,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 490.94,
+      "hour_of_day": 11,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 60.3,
+      "hour_of_day": 20,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 188.49,
+      "hour_of_day": 18,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 179.53,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1626.08,
+      "hour_of_day": 11,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 6
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 32.27,
+      "hour_of_day": 18,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 480.51,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 399.99,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 60.46,
+      "hour_of_day": 8,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 221.59,
+      "hour_of_day": 10,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 276.1,
+      "hour_of_day": 1,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 362.47,
+      "hour_of_day": 17,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 545.59,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 568.23,
+      "hour_of_day": 21,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 129.26,
+      "hour_of_day": 8,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2776.66,
+      "hour_of_day": 21,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 152.59,
+      "hour_of_day": 9,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 9
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 452.1,
+      "hour_of_day": 8,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 586.62,
+      "hour_of_day": 9,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 271.57,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 297.76,
+      "hour_of_day": 18,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2035.46,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 138.47,
+      "hour_of_day": 12,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 392.54,
+      "hour_of_day": 21,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 362.68,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 589.95,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 124.17,
+      "hour_of_day": 1,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 9
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 299.31,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2908.77,
+      "hour_of_day": 17,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 324.64,
+      "hour_of_day": 19,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 359.13,
+      "hour_of_day": 9,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 210.5,
+      "hour_of_day": 19,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 502.72,
+      "hour_of_day": 13,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2181.46,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 68.05,
+      "hour_of_day": 8,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 114.56,
+      "hour_of_day": 18,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 274.92,
+      "hour_of_day": 9,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 154.72,
+      "hour_of_day": 16,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 257.36,
+      "hour_of_day": 8,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 185.12,
+      "hour_of_day": 3,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1853.51,
+      "hour_of_day": 19,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 194.21,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 403.66,
+      "hour_of_day": 6,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 290.64,
+      "hour_of_day": 0,
+      "merchant_category": "Telecommunications",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 594.99,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2690.98,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 122.9,
+      "hour_of_day": 20,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2312.97,
+      "hour_of_day": 1,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 465.28,
+      "hour_of_day": 4,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 267.62,
+      "hour_of_day": 1,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2511.55,
+      "hour_of_day": 14,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 579.1,
+      "hour_of_day": 5,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 351.76,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 151.35,
+      "hour_of_day": 6,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 329.8,
+      "hour_of_day": 21,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 420.75,
+      "hour_of_day": 4,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2286.45,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 472.61,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 332.23,
+      "hour_of_day": 20,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 331.51,
+      "hour_of_day": 3,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 217.17,
+      "hour_of_day": 2,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2493.01,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 13
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 358.37,
+      "hour_of_day": 11,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2799.38,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 460.16,
+      "hour_of_day": 8,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 90.89,
+      "hour_of_day": 22,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2195.02,
+      "hour_of_day": 0,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 391.82,
+      "hour_of_day": 0,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2480.98,
+      "hour_of_day": 15,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1796.55,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2762.93,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 529.19,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 102.81,
+      "hour_of_day": 22,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 367.08,
+      "hour_of_day": 22,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 172.98,
+      "hour_of_day": 17,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 483.54,
+      "hour_of_day": 14,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 190.25,
+      "hour_of_day": 13,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 355.73,
+      "hour_of_day": 3,
+      "merchant_category": "Grocery",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 513.81,
+      "hour_of_day": 15,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 566.31,
+      "hour_of_day": 1,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 36.58,
+      "hour_of_day": 8,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 421.08,
+      "hour_of_day": 5,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 132.11,
+      "hour_of_day": 1,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 567.13,
+      "hour_of_day": 6,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 145.87,
+      "hour_of_day": 3,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2062.1,
+      "hour_of_day": 1,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 232.29,
+      "hour_of_day": 7,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 259.31,
+      "hour_of_day": 10,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 207.88,
+      "hour_of_day": 17,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 352.59,
+      "hour_of_day": 8,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 449.52,
+      "hour_of_day": 12,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 497.11,
+      "hour_of_day": 7,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 235.09,
+      "hour_of_day": 10,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 330.14,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 28.72,
+      "hour_of_day": 0,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1467.42,
+      "hour_of_day": 17,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 328.17,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1231.03,
+      "hour_of_day": 2,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 541.5,
+      "hour_of_day": 15,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 330.2,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1151.11,
+      "hour_of_day": 20,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 71.33,
+      "hour_of_day": 12,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 423.11,
+      "hour_of_day": 7,
+      "merchant_category": "Grocery",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 599.37,
+      "hour_of_day": 15,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 377.96,
+      "hour_of_day": 9,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 485.36,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 263.06,
+      "hour_of_day": 4,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 174.81,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 272.79,
+      "hour_of_day": 12,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2119.78,
+      "hour_of_day": 3,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 13
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 362.77,
+      "hour_of_day": 19,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 308.0,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 793.89,
+      "hour_of_day": 19,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 6
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 920.95,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 173.93,
+      "hour_of_day": 20,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 292.19,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 218.06,
+      "hour_of_day": 14,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1063.49,
+      "hour_of_day": 14,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 362.2,
+      "hour_of_day": 2,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 485.9,
+      "hour_of_day": 21,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 485.46,
+      "hour_of_day": 14,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 294.29,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 60.02,
+      "hour_of_day": 12,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 379.32,
+      "hour_of_day": 13,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1021.0,
+      "hour_of_day": 3,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 13
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 143.95,
+      "hour_of_day": 11,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 189.49,
+      "hour_of_day": 5,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 456.93,
+      "hour_of_day": 7,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 112.51,
+      "hour_of_day": 2,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 97.08,
+      "hour_of_day": 22,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2602.49,
+      "hour_of_day": 14,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 526.97,
+      "hour_of_day": 0,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 290.71,
+      "hour_of_day": 15,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 588.12,
+      "hour_of_day": 2,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 338.79,
+      "hour_of_day": 9,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 39.93,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 348.51,
+      "hour_of_day": 0,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 13
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 2458.83,
+      "hour_of_day": 11,
+      "merchant_category": "Electronics",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 8
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 587.08,
+      "hour_of_day": 5,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 469.03,
+      "hour_of_day": 3,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 358.55,
+      "hour_of_day": 21,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 79.19,
+      "hour_of_day": 1,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 265.08,
+      "hour_of_day": 3,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 1898.2,
+      "hour_of_day": 4,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 170.87,
+      "hour_of_day": 22,
+      "merchant_category": "Digital Goods / Gift Cards",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 197.79,
+      "hour_of_day": 8,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 570.07,
+      "hour_of_day": 12,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2000.01,
+      "hour_of_day": 2,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 1929.77,
+      "hour_of_day": 1,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 3
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 77.28,
+      "hour_of_day": 4,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 336.01,
+      "hour_of_day": 4,
+      "merchant_category": "Telecommunications",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 219.79,
+      "hour_of_day": 7,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 194.66,
+      "hour_of_day": 12,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2616.2,
+      "hour_of_day": 13,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 577.91,
+      "hour_of_day": 15,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 475.02,
+      "hour_of_day": 1,
+      "merchant_category": "Telecommunications",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 424.04,
+      "hour_of_day": 14,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 173.0,
+      "hour_of_day": 4,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 246.53,
+      "hour_of_day": 0,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 424.16,
+      "hour_of_day": 20,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 109.13,
+      "hour_of_day": 4,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 180.77,
+      "hour_of_day": 18,
+      "merchant_category": "Electronics",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 2499.5,
+      "hour_of_day": 2,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 11
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 228.95,
+      "hour_of_day": 17,
+      "merchant_category": "Online Retail: Clothing",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 315.45,
+      "hour_of_day": 20,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 358.36,
+      "hour_of_day": 20,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 50.86,
+      "hour_of_day": 10,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 57.78,
+      "hour_of_day": 6,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 376.61,
+      "hour_of_day": 3,
+      "merchant_category": "Electronics",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 461.61,
+      "hour_of_day": 2,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 43.12,
+      "hour_of_day": 2,
+      "merchant_category": "Telecommunications",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 554.77,
+      "hour_of_day": 12,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 26.17,
+      "hour_of_day": 4,
+      "merchant_category": "Travel & Airlines",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 463.66,
+      "hour_of_day": 13,
+      "merchant_category": "Grocery",
+      "device_signal": "unrecognized device, VOIP number",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 274.37,
+      "hour_of_day": 6,
+      "merchant_category": "Grocery",
+      "device_signal": "recognized device, home network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 212.5,
+      "hour_of_day": 14,
+      "merchant_category": "Money Transfer Services",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 10
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 35.61,
+      "hour_of_day": 20,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "new device, spoofed caller ID",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 569.55,
+      "hour_of_day": 11,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  },
+  {
+    "case": {
+      "amount": 741.82,
+      "hour_of_day": 19,
+      "merchant_category": "Electronics",
+      "device_signal": "unrecognized device, Tor exit node",
+      "campaign_burst_count": 0
+    },
+    "label": 1
+  },
+  {
+    "case": {
+      "amount": 214.97,
+      "hour_of_day": 14,
+      "merchant_category": "Luxury Goods",
+      "device_signal": "known device, mobile carrier network",
+      "campaign_burst_count": 0
+    },
+    "label": 0
+  }
+]

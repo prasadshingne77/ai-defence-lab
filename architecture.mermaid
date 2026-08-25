@@ -1,0 +1,64 @@
+flowchart TB
+    subgraph Orchestration["Apache Airflow — Orchestration Layer"]
+        direction TB
+        DAG1["DAG 1: attack_simulation_dag\n(runs every N min, generates batch of synthetic attacks)"]
+        DAG2["DAG 2: defense_pipeline_dag\n(triggered on new transactions)"]
+    end
+
+    subgraph RedTeam["Red Team — Attack Agent (LangGraph)"]
+        direction TB
+        A1[Persona Planner Agent\npicks attack type: deepfake auth /\nsynthetic identity / phishing /\ncard-testing script]
+        A2[Attack Generator Agent\ndrafts synthetic transaction\nor fraud narrative]
+        A3[Self-Critique Agent\n'would this get caught?'\nrefines the attack]
+        A1 --> A2 --> A3
+        A3 -->|refine loop| A2
+    end
+
+    subgraph Storage["PostgreSQL"]
+        DB1[(synthetic_transactions)]
+        DB2[(agent_reasoning_logs)]
+        DB3[(verdicts_and_flags)]
+    end
+
+    subgraph KB["RAG Knowledge Base"]
+        KB1[(Fraud typology docs,\nPCI-DSS summaries,\npast incident write-ups)]
+        VDB[(Vector Store\ne.g. Chroma / pgvector)]
+        KB1 --> VDB
+    end
+
+    subgraph BlueTeam["Blue Team — Defense Agents (LangGraph)"]
+        direction TB
+        B1[Retriever\npulls relevant fraud rules\nfrom Vector Store]
+        B2[Judge Agent\nclassifies transaction using\ntransaction + retrieved context\n+ anomaly score]
+        B3[Verifier Agent\ncross-examines Judge's verdict,\nchallenges weak reasoning]
+        B4[Final Verdict\nfraud / legit + confidence\n+ full reasoning trace]
+        B1 --> B2 --> B3 --> B4
+    end
+
+    subgraph API["FastAPI Layer"]
+        E1[/GET /transactions/]
+        E2[/GET /verdicts/]
+        E3[/GET /agent-trace/:id/]
+    end
+
+    subgraph UI["Dashboard (Streamlit / React)"]
+        F1[Live transaction feed]
+        F2[Flagged fraud cases]
+        F3[Agent reasoning viewer\nred vs blue debate transcript]
+    end
+
+    DAG1 --> RedTeam
+    A3 --> DB1
+    A3 --> DB2
+
+    DB1 --> DAG2
+    DAG2 --> BlueTeam
+    VDB --> B1
+    B4 --> DB3
+    B4 --> DB2
+
+    DB1 --> API
+    DB3 --> API
+    DB2 --> API
+
+    API --> UI
